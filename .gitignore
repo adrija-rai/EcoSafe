@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+ecosafe_env/
+venv/
+
+# Streamlit/temp
+temp/
+output/
+
+# YOLO training outputs
+runs/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Queue
+repair_queue.csv
+
+# Large datasets and archives
+datasets/
+*.zip
